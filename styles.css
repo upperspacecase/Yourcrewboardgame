@@ -37,7 +37,7 @@ body {
 .hero__image {
   position: absolute;
   inset: 0;
-  background-image: url("images/hero.png");
+  background-image: url("images/hero.jpeg");
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;
@@ -128,8 +128,16 @@ body {
   font-size: clamp(16px, 1.15vw, 18px);
   line-height: 1.55;
   color: var(--ink-muted);
-  margin: 0 0 clamp(28px, 3vw, 40px);
-  max-width: 38ch;
+  margin: 0 0 clamp(16px, 1.5vw, 20px);
+  max-width: 42ch;
+}
+
+.hero__lede--accent {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(18px, 1.4vw, 22px);
+  color: var(--cream);
+  margin-bottom: clamp(28px, 3vw, 40px);
 }
 
 .hero__cta {
@@ -572,6 +580,189 @@ body {
   font-family: var(--sans);
   font-size: 15px;
   color: rgba(26, 20, 16, 0.65);
+}
+
+/* ---------- The questions ---------- */
+
+.questions {
+  background: var(--cream);
+  color: var(--cream-ink);
+  padding: clamp(80px, 10vw, 140px) 0;
+}
+
+.questions .eyebrow {
+  color: rgba(26, 20, 16, 0.55);
+}
+
+.questions__list {
+  list-style: none;
+  margin: clamp(36px, 4vw, 56px) 0 clamp(48px, 6vw, 80px);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(14px, 1.5vw, 20px);
+}
+
+.questions__list li {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(22px, 2.6vw, 34px);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: rgba(26, 20, 16, 0.85);
+}
+
+.questions__payoff {
+  border-top: 1px solid rgba(26, 20, 16, 0.15);
+  padding-top: clamp(24px, 2.5vw, 32px);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.questions__payoff p {
+  font-family: var(--sans);
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.4;
+  color: rgba(26, 20, 16, 0.78);
+  margin: 0;
+}
+
+.questions__payoff p:last-child {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 600;
+  color: var(--cream-ink);
+}
+
+/* ---------- Distributed teams ---------- */
+
+.distributed {
+  background: var(--bg);
+  color: var(--ink);
+  padding: clamp(80px, 10vw, 140px) 0;
+}
+
+.distributed .eyebrow {
+  color: var(--ink-faint);
+}
+
+.distributed__lists {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 4vw, 56px);
+}
+
+.distributed__group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.distributed__label {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--cream);
+  margin: 0 0 6px;
+}
+
+.distributed__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.distributed__list li {
+  font-family: var(--serif);
+  font-size: clamp(17px, 1.5vw, 20px);
+  line-height: 1.35;
+  color: var(--ink-muted);
+  padding-left: 22px;
+  position: relative;
+}
+
+.distributed__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 12px;
+  height: 1px;
+  background: var(--ink-faint);
+}
+
+/* ---------- What arrives ---------- */
+
+.arrives {
+  background: var(--cream);
+  color: var(--cream-ink);
+  padding: clamp(80px, 10vw, 140px) 0;
+}
+
+.arrives .eyebrow {
+  color: rgba(26, 20, 16, 0.55);
+}
+
+.arrives__intro {
+  font-family: var(--serif);
+  font-size: clamp(20px, 1.8vw, 26px);
+  line-height: 1.35;
+  color: rgba(26, 20, 16, 0.85);
+  margin: clamp(20px, 2vw, 28px) 0 0;
+  max-width: 32ch;
+}
+
+.arrives__label {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(26, 20, 16, 0.55);
+  margin: 0 0 18px;
+}
+
+.arrives__list {
+  list-style: none;
+  margin: 0 0 clamp(28px, 3vw, 36px);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.arrives__list li {
+  font-family: var(--sans);
+  font-size: 16px;
+  color: var(--cream-ink);
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(26, 20, 16, 0.1);
+}
+
+.arrives__list li:last-child {
+  border-bottom: none;
+}
+
+.arrives__note {
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.55;
+  color: rgba(26, 20, 16, 0.65);
+  margin: 0;
+  max-width: 36ch;
+}
+
+@media (max-width: 700px) {
+  .distributed__lists {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
 }
 
 /* ---------- Pricing ---------- */
